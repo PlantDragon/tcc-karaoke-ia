@@ -7,7 +7,7 @@
       IFSC - Instituto Federal de Santa Catarina</p>
     </td>
     <td align="right">
-      <img src="imagens/logo-ifsc.png" width="140">
+      <img src="images/logo-ifsc.png" width="140">
     </td>
   </tr>
 </table>
