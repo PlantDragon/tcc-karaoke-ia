@@ -69,6 +69,17 @@ A etapa de separação de fontes utiliza como base a implementação disponibili
 
 O repositório fornece a implementação e os recursos necessários para a execução dos modelos de separação utilizados neste projeto, incluindo o Mel-Band RoFormer.
 
+O checkpoint pré-treinado do Mel-Band RoFormer e o arquivo de configuração utilizados neste projeto são disponibilizados pelo projeto **[Music-Source-Separation-Training](https://github.com/ZFTurbo/Music-Source-Separation-Training)**. O checkpoint não está incluído neste repositório devido ao seu tamanho.
+
+Para executar a separação de fontes, o checkpoint deve ser baixado separadamente e colocado na pasta `model_checkpoint`, localizada na raiz deste projeto.
+
+O arquivo de configuração `.yaml`, disponibilizado na pasta `configs/KimberleyJensen/configs_vocals_mel_band_roformer` do projeto **Music-Source-Separation-Training**, também deve ser baixado e colocado na pasta `model`, criada dentro da pasta `configs` desse repositório.
+
+Os arquivos utilizados neste projeto podem ser obtidos nos seguintes endereços:
+
+- **Arquivo de configuração YAML:** [config_vocals_mel_band_roformer_kj.yaml](https://raw.githubusercontent.com/ZFTurbo/Music-Source-Separation-Training/main/configs/KimberleyJensen/config_vocals_mel_band_roformer_kj.yaml)
+- **Checkpoint pré-treinado:** [MelBandRoformer.ckpt](https://huggingface.co/KimberleyJSN/melbandroformer/resolve/main/MelBandRoformer.ckpt)
+
 O código deste repositório contém os scripts desenvolvidos especificamente para configurar, testar e integrar essa implementação ao fluxo proposto no TCC, não reproduzindo integralmente o código do projeto original.
 
 ### Obtendo o repositório
@@ -226,6 +237,17 @@ The source separation stage is based on the implementation provided by:
 **[Music-Source-Separation-Training](https://github.com/ZFTurbo/Music-Source-Separation-Training)**, developed by **ZFTurbo**.
 
 The repository provides the implementation and resources required to run the source separation models used in this project, including Mel-Band RoFormer.
+
+The pre-trained Mel-Band RoFormer checkpoint and the configuration file used in this project are provided by the **[Music-Source-Separation-Training](https://github.com/ZFTurbo/Music-Source-Separation-Training)** project. The checkpoint is not included in this repository due to its file size.
+
+To run the source separation, the checkpoint must be downloaded separately and placed in the `model_checkpoint` folder located at the root of this project.
+
+The `.yaml` configuration file, provided in the `configs/KimberleyJensen` folder of the **Music-Source-Separation-Training** project, must also be downloaded and placed in the `model` folder created inside the `configs` folder of that repository.
+
+The files used in this project can be obtained from the following locations:
+
+- **YAML configuration file:** [config_vocals_mel_band_roformer_kj.yaml](https://raw.githubusercontent.com/ZFTurbo/Music-Source-Separation-Training/main/configs/KimberleyJensen/config_vocals_mel_band_roformer_kj.yaml)
+- **Pre-trained checkpoint:** [MelBandRoformer.ckpt](https://huggingface.co/KimberleyJSN/melbandroformer/resolve/main/MelBandRoformer.ckpt)
 
 The code in this repository contains the scripts specifically developed to configure, test, and integrate that implementation into the workflow proposed in the TCC. It does not reproduce the complete source code of the original project.
 
